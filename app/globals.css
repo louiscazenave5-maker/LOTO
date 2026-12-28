@@ -6,3 +6,24 @@ aside{padding:28px 24px;overflow:hidden;border-top:5px solid #ee2545}aside h2 sv
 @media(max-width:950px){.layout{grid-template-columns:1fr}.art{right:-10%}nav{gap:15px}.grid{gap:8px}aside{max-width:460px;width:100%;margin:auto}}
 @media(max-width:720px){nav{height:auto;flex-wrap:wrap;justify-content:space-between;gap:0}strong{width:100%;text-align:center;margin:12px 0;font-size:22px}nav button{font-size:12px;padding:10px 0;gap:4px}nav svg{display:none}.banner{padding:21px 16px;margin:14px 0}.art{transform:scale(.44);transform-origin:right top;right:-6%;top:12%;height:180px}.banner small{font-size:8px;letter-spacing:1px}h1{font-size:28px}.meta,.meta span{font-size:11px}.meta span{padding:6px 8px}article,aside{padding:18px 14px}h2{font-size:18px}.flash,.reset,select{padding:8px;font-size:12px}.grid{gap:7px;grid-template-columns:repeat(7,1fr)}.grid button{font-size:14px}.p1 .grid{grid-template-columns:repeat(6,1fr)}.line{gap:5px;flex-wrap:wrap}.tear{margin-inline:-15px}.row{padding:12px 0}.row .balls{margin:0}.layout{gap:14px}}
 label+label{margin-top:16px}.input{margin-top:8px}.barcode{margin-top:18px;height:28px}
+
+/* Préparation de plusieurs grilles avant une seule validation. */
+button:disabled{cursor:default}button:disabled:hover{filter:none}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #2059d7;outline-offset:3px}
+.draft-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;padding-bottom:16px;border-bottom:1px solid #e7eaf1}
+.draft-tabs button{border:1px solid #dde5f1;border-radius:10px;padding:10px 13px;color:#596780;font-size:13px;background:#f7f9fd}
+.draft-tabs button.selected{background:#edf3ff;border-color:#2059d7;color:#174eae}.draft-tabs svg{width:16px;height:16px}
+.add-grid-area{margin-top:24px;border-top:1px solid #e7eaf1;padding-top:20px}
+.add-grid{width:100%;border:1px dashed #2059d7;background:#f0f5ff;color:#174eae;padding:14px;border-radius:11px}
+.add-grid:disabled{border-color:#dbe1ec;background:#f5f7fb;color:#8b96ab}
+.draft-help{display:block;color:#69758e;font-size:12px;line-height:1.55}.add-grid-area .draft-help{margin-top:10px;text-align:center}
+.draft-progress{color:#69758e;font-size:11px;white-space:nowrap}.draft-list{margin-top:14px;display:grid;gap:10px}
+.draft-preview{padding:12px 10px 8px;border:1px solid #e2e8f2;background:#fafbfe;border-radius:11px;min-width:0}
+.draft-preview.selected{border-color:#96b1ee;background:#f4f7ff}.draft-preview .balls{margin:12px 0 0}.draft-preview .balls b{max-width:36px;font-size:13px}
+.edit-draft{font-size:13px;color:#174eae}.draft-controls{display:flex;align-items:center;gap:7px}
+.ready-badge,.pending-badge{font-size:10px;white-space:nowrap;padding:4px 6px;border-radius:20px;background:#e6f4ec;color:#247348}
+.pending-badge{background:#fff1cf;color:#91620b}.remove-grid{color:#a4495b;padding:4px}.remove-grid svg{width:15px;height:15px}
+.ticket-total{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #e1e6ef;margin-top:18px;padding-top:17px}
+.ticket-total>div{display:grid;gap:6px;font-size:13px}.ticket-total span{font-size:12px;color:#69758e}.ticket-total>b{font-size:23px;white-space:nowrap;letter-spacing:-.7px}
+.stale-drafts p{font-size:12px;background:#fff2d6}.stale-drafts .flash{width:100%;margin-top:10px}
+@media(max-width:720px){.draft-tabs{gap:6px;margin-top:18px}.draft-tabs button{padding:9px 10px}.ticket-total>b{font-size:22px}}
